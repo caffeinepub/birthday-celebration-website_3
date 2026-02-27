@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 15,
+  "summary": "A romantic, elegant birthday website for Pallavi with soft pink/lavender/white theme. Features hero section with animated gradient and floating hearts, photo gallery with lightbox, emotional message with typing animation, live countdown to February 28th, surprise confetti section, background music support, and a footer. The 'Our Memories' timeline section has been removed. Uses Playfair Display and Poppins fonts. Fully responsive with smooth animations.",
+  "architectural_notes": [
+    "Theme: soft pink, lavender, and white color palette",
+    "Fonts: Playfair Display (headings) and Poppins (body)",
+    "Style: elegant, emotional, slightly cinematic — premium not childish",
+    "Fully responsive design (mobile-friendly)"
+  ],
+  "known_issues": [
+    "User-provided photos not displaying in gallery — likely file path or asset loading issue"
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-rebuild-the-entire-frontend-as-a-romantic-elegant-cinematic-single-page-birthday-website-for-pallavi-apply-a-consistent-soft-pink-f9b8c8-lavender-c9b8f0-and-white-fff-color-palette-throughout-use-playfair-display-for-headings-and-poppins-for-body-text-load-both-from-google-fonts-all-sections-must-be-fully-responsive-and-mobile-friendly",
+      "title": "Rebuild the entire frontend as a romantic, elegant, cinematic single-page birthday website for Pallavi. Apply a consistent soft pink (#f9b8c8), lavender (#c9b8f0), and white (#fff) color palette throughout. Use Playfair Display for headings and Poppins for body text (load both from Google Fonts). All sections must be fully responsive and mobile-friendly.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-full-screen-hero-section-with-large-heading-happy-birthday-pallavi-in-playfair-display-subtext-celebrating-you-on-28th-february-in-poppins-a-css-animated-soft-gradient-background-cycling-through-pink-and-lavender-tones-and-continuously-floating-heart-particles-animated-in-css-js-include-a-fixed-floating-music-toggle-button-top-right-that-plays-pauses-a-looping-background-audio-track-placeholder-audio-file-at-assets-music-background-mp3-slot-for-user-provided-song-button-shows-play-pause-mute-icons",
+      "title": "Build a full-screen Hero Section with: large heading 'Happy Birthday Pallavi ❤️' in Playfair Display, subtext 'Celebrating you on 28th February' in Poppins, a CSS-animated soft gradient background cycling through pink and lavender tones, and continuously floating heart particles animated in CSS/JS. Include a fixed floating music toggle button (top-right) that plays/pauses a looping background audio track (placeholder audio file at /assets/music/background.mp3 — slot for user-provided song). Button shows play/pause/mute icons.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-photo-gallery-section-titled-our-moments-using-all-19-uploaded-user-photos-as-the-gallery-images-place-the-images-at-frontend-public-assets-photos-with-filenames-matching-the-originals-img-20260227-wa0000-jpg-through-img-20260227-wa0019-jpg-display-them-in-a-responsive-css-grid-3-columns-desktop-2-tablet-1-mobile-each-card-shows-a-photo-with-a-soft-caption-e-g-always-glowing-simply-beautiful-etc-assign-a-unique-romantic-caption-to-each-on-hover-show-a-scale-up-and-soft-overlay-animation-on-click-open-a-fullscreen-lightbox-with-prev-next-navigation-and-close-button",
+      "title": "Build a Photo Gallery Section titled 'Our Moments' using all 19 uploaded user photos as the gallery images. Place the images at frontend/public/assets/photos/ with filenames matching the originals (IMG-20260227-WA0000.jpg through IMG-20260227-WA0019.jpg). Display them in a responsive CSS grid (3 columns desktop, 2 tablet, 1 mobile). Each card shows a photo with a soft caption (e.g. 'Always glowing ✨', 'Simply beautiful 💕', etc. — assign a unique romantic caption to each). On hover, show a scale-up and soft overlay animation. On click, open a fullscreen lightbox with prev/next navigation and close button.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-timeline-section-titled-our-memories-with-a-vertical-timeline-design-include-at-least-6-sample-memory-entries-with-romantic-placeholder-dates-and-short-descriptions-e-g-february-2023-the-day-everything-changed-december-2023-first-time-we-laughed-until-we-cried-etc-each-entry-should-appear-with-a-scroll-triggered-fade-in-animation-using-intersectionobserver-alternate-entries-left-right-on-desktop-stacked-on-mobile",
+      "title": "Build a Timeline Section titled 'Our Memories' with a vertical timeline design. Include at least 6 sample memory entries with romantic placeholder dates and short descriptions (e.g. 'February 2023 — The day everything changed 💫', 'December 2023 — First time we laughed until we cried 🥹', etc.). Each entry should appear with a scroll-triggered fade-in animation using IntersectionObserver. Alternate entries left/right on desktop, stacked on mobile.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-special-message-section-with-a-long-emotional-birthday-message-for-pallavi-rendered-with-a-typewriter-typing-animation-effect-the-message-should-be-heartfelt-and-personal-approx-150-200-words-beginning-with-dear-pallavi-and-ending-with-a-warm-closing-use-a-cursor-blink-effect-the-typing-animation-starts-when-the-section-scrolls-into-view",
+      "title": "Build a Special Message Section with a long emotional birthday message for Pallavi rendered with a typewriter/typing animation effect. The message should be heartfelt and personal (approx. 150–200 words), beginning with 'Dear Pallavi,' and ending with a warm closing. Use a cursor blink effect. The typing animation starts when the section scrolls into view.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-countdown-section-titled-counting-down-to-your-special-day-with-a-live-javascript-countdown-timer-targeting-february-28-of-the-next-upcoming-year-display-days-hours-minutes-and-seconds-in-large-stylized-countdown-tiles-if-the-current-date-is-already-past-february-28-of-the-current-year-target-february-28-of-the-next-year-show-a-celebratory-message-it-s-your-day-when-the-timer-reaches-zero",
+      "title": "Build a Countdown Section titled 'Counting Down to Your Special Day' with a live JavaScript countdown timer targeting February 28 of the next upcoming year. Display days, hours, minutes, and seconds in large stylized countdown tiles. If the current date is already past February 28 of the current year, target February 28 of the next year. Show a celebratory message 'It's Your Day! 🎉' when the timer reaches zero.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-surprise-section-with-a-centered-button-labeled-click-for-surprise-on-click-trigger-a-full-screen-confetti-animation-using-canvas-confetti-or-a-pure-css-js-confetti-implementation-and-display-a-sweet-popup-modal-overlay-with-a-short-message-like-you-are-the-most-beautiful-person-in-my-world-pallavi-happy-birthday-the-modal-should-have-a-close-button-and-a-soft-pink-lavender-style",
+      "title": "Build a Surprise Section with a centered button labeled '🎁 Click for Surprise'. On click, trigger a full-screen confetti animation (using canvas-confetti or a pure CSS/JS confetti implementation) and display a sweet popup/modal overlay with a short message like 'You are the most beautiful person in my world, Pallavi. Happy Birthday! ❤️'. The modal should have a close button and a soft pink/lavender style.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-footer-at-the-bottom-of-the-page-displaying-the-text-made-with-for-pallavi-in-playfair-display-centered-with-a-soft-pink-lavender-gradient-background-include-a-small-animated-pulsing-heart-icon",
+      "title": "Build a Footer at the bottom of the page displaying the text 'Made with ❤️ for Pallavi' in Playfair Display, centered, with a soft pink/lavender gradient background. Include a small animated pulsing heart icon.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-smooth-scroll-reveal-animations-globally-using-intersectionobserver-all-sections-fade-in-and-slide-up-gently-as-they-enter-the-viewport-add-smooth-scroll-behavior-to-the-page-ensure-all-transitions-and-animations-use-css-cubic-bezier-easing-for-a-premium-cinematic-feel-rather-than-default-linear-transitions",
+      "title": "Apply smooth scroll-reveal animations globally using IntersectionObserver: all sections fade in and slide up gently as they enter the viewport. Add smooth scroll behavior to the page. Ensure all transitions and animations use CSS cubic-bezier easing for a premium, cinematic feel rather than default linear transitions.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-background-music-playback-in-musictoggle-tsx-the-audio-file-is-expected-at-assets-music-background-mp3-ensure-the-audio-element-is-correctly-constructed-with-the-right-public-path-that-the-src-resolves-properly-at-runtime-use-an-absolute-path-from-the-public-root-e-g-assets-music-background-mp3-and-that-playback-is-triggered-reliably-on-user-interaction-button-click-add-clear-error-handling-so-if-the-file-is-missing-the-button-still-works-without-crashing-also-verify-the-audio-element-s-loop-and-preload-attributes-are-set-correctly",
+      "title": "Fix the background music playback in MusicToggle.tsx. The audio file is expected at /assets/music/background.mp3. Ensure the audio element is correctly constructed with the right public path, that the src resolves properly at runtime (use an absolute path from the public root, e.g. '/assets/music/background.mp3'), and that playback is triggered reliably on user interaction (button click). Add clear error handling so if the file is missing the button still works without crashing. Also verify the audio element's loop and preload attributes are set correctly.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-photo-gallery-in-gallerysection-tsx-so-that-all-19-user-provided-photos-are-displayed-correctly-the-images-are-located-at-frontend-public-assets-photos-with-filenames-img-20260227-wa0000-jpg-through-img-20260227-wa0018-jpg-19-photos-total-update-all-img-src-paths-to-use-absolute-public-paths-e-g-assets-photos-img-20260227-wa0000-jpg-so-they-resolve-correctly-at-runtime-ensure-all-19-images-are-referenced-in-the-gallery-data-array-with-their-correct-filenames-and-that-none-are-skipped-or-have-incorrect-paths-verify-the-grid-layout-hover-animations-captions-and-lightbox-still-function-correctly-after-the-fix",
+      "title": "Fix the photo gallery in GallerySection.tsx so that all 19 user-provided photos are displayed correctly. The images are located at frontend/public/assets/photos/ with filenames IMG-20260227-WA0000.jpg through IMG-20260227-WA0018.jpg (19 photos total). Update all img src paths to use absolute public paths (e.g. '/assets/photos/IMG-20260227-WA0000.jpg') so they resolve correctly at runtime. Ensure all 19 images are referenced in the gallery data array with their correct filenames and that none are skipped or have incorrect paths. Verify the grid layout, hover animations, captions, and lightbox still function correctly after the fix.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-place-the-user-provided-song-file-as-the-background-music-track-at-frontend-public-assets-music-background-mp3-replacing-any-existing-placeholder-ensure-musictoggle-tsx-references-this-file-at-the-absolute-public-path-assets-music-background-mp3-so-it-loads-and-plays-correctly-when-the-user-clicks-the-music-toggle-button",
+      "title": "Place the user-provided song file as the background music track at frontend/public/assets/music/background.mp3, replacing any existing placeholder. Ensure MusicToggle.tsx references this file at the absolute public path '/assets/music/background.mp3' so it loads and plays correctly when the user clicks the music toggle button.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-background-music-playback-in-musictoggle-tsx-so-that-the-song-at-assets-music-background-mp3-plays-reliably-when-the-user-clicks-the-music-toggle-button-rewrite-the-audio-initialization-logic-to-1-create-the-audio-object-lazily-on-first-user-interaction-rather-than-on-component-mount-to-bypass-browser-autoplay-restrictions-2-explicitly-call-audio-load-before-audio-play-to-ensure-the-file-is-fetched-3-handle-the-promise-returned-by-audio-play-with-a-catch-to-surface-any-playback-errors-gracefully-4-confirm-the-src-is-set-to-the-absolute-public-path-assets-music-background-mp3-and-5-ensure-loop-true-and-preload-auto-are-set-on-the-audio-element-the-button-must-still-render-and-toggle-state-correctly-even-if-the-file-fails-to-load",
+      "title": "Fix background music playback in MusicToggle.tsx so that the song at '/assets/music/background.mp3' plays reliably when the user clicks the music toggle button. Rewrite the audio initialization logic to: (1) create the Audio object lazily on first user interaction rather than on component mount to bypass browser autoplay restrictions, (2) explicitly call audio.load() before audio.play() to ensure the file is fetched, (3) handle the promise returned by audio.play() with a .catch() to surface any playback errors gracefully, (4) confirm the src is set to the absolute public path '/assets/music/background.mp3', and (5) ensure loop=true and preload='auto' are set on the audio element. The button must still render and toggle state correctly even if the file fails to load.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-our-memories-timeline-section-entirely-from-the-page-delete-or-disable-timelinesection-tsx-and-remove-its-import-and-usage-from-app-tsx-so-it-no-longer-appears-anywhere-on-the-site",
+      "title": "Remove the 'Our Memories' timeline section entirely from the page. Delete or disable TimelineSection.tsx and remove its import and usage from App.tsx so it no longer appears anywhere on the site.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-background-music-in-musictoggle-tsx-continues-playing-without-interruption-across-the-entire-page-session-the-audio-must-not-stop-or-reset-when-navigating-between-sections-scrolling-or-any-re-renders-occur-preserve-the-lazy-load-on-first-interaction-pattern-loop-true-and-preload-auto-settings",
+      "title": "Ensure the background music in MusicToggle.tsx continues playing without interruption across the entire page session. The audio must not stop or reset when navigating between sections, scrolling, or any re-renders occur. Preserve the lazy-load-on-first-interaction pattern, loop=true, and preload='auto' settings.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-surprise-popup-modal-message-in-surprisesection-tsx-with-the-user-provided-text-the-user-indicated-they-want-custom-text-written-in-the-special-gift-modal-but-did-not-supply-the-content-in-this-message-use-the-placeholder-you-are-the-most-beautiful-person-in-my-world-pallavi-every-day-with-you-is-a-gift-happy-birthday-my-love-until-the-actual-text-is-provided-maintain-the-existing-pink-lavender-modal-styling-and-close-button",
+      "title": "Update the surprise popup modal message in SurpriseSection.tsx with the user-provided text. The user indicated they want custom text written in the special gift modal but did not supply the content in this message — use the placeholder: 'You are the most beautiful person in my world, Pallavi. Every day with you is a gift. Happy Birthday, my love! ❤️' until the actual text is provided. Maintain the existing pink/lavender modal styling and close button.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-musictoggle-tsx-to-attempt-auto-playing-the-background-music-as-soon-as-the-website-is-opened-on-component-mount-immediately-try-to-play-the-audio-at-assets-music-background-mp3-without-waiting-for-a-user-click-because-browsers-block-autoplay-of-unmuted-audio-set-the-audio-element-to-muted-initially-attempt-to-play-it-and-if-successful-unmute-it-this-is-the-standard-muted-autoplay-technique-that-bypasses-autoplay-restrictions-if-the-muted-autoplay-attempt-fails-e-g-browser-policy-blocks-it-entirely-fall-back-to-the-existing-lazy-load-on-first-click-behaviour-the-toggle-button-must-still-reflect-the-current-playing-paused-state-correctly-and-the-user-must-still-be-able-to-pause-resume-with-the-button-preserve-loop-true-and-preload-auto",
+      "title": "Update MusicToggle.tsx to attempt auto-playing the background music as soon as the website is opened. On component mount, immediately try to play the audio at '/assets/music/background.mp3' without waiting for a user click. Because browsers block autoplay of unmuted audio, set the audio element to muted initially, attempt to play it, and if successful unmute it — this is the standard 'muted autoplay' technique that bypasses autoplay restrictions. If the muted autoplay attempt fails (e.g. browser policy blocks it entirely), fall back to the existing lazy-load-on-first-click behaviour. The toggle button must still reflect the current playing/paused state correctly, and the user must still be able to pause/resume with the button. Preserve loop=true and preload='auto'.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with animated gradient background, floating hearts, and background music autoplay",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Photo gallery with grid layout, hover animations, lightbox effect, and captions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Special message section with typing animation effect",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Live countdown timer to February 28th",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Surprise section with confetti animation and popup message on button click",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Footer with 'Made with love for Pallavi' text",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Background music support for user-provided songs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add user-provided song as the background music track",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Auto-play background music as soon as the website is opened (on page load/first interaction)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Pallavi Birthday Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

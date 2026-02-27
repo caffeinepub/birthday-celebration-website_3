@@ -1,0 +1,26 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Auto-play background music on page load",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "summary": "Implement muted autoplay for background music on page load with fallback to click-to-play if blocked",
+      "acceptanceCriteria": [
+        "When the page first loads, the audio begins playing automatically without requiring the user to click the music button.",
+        "The muted-autoplay trick is used: audio starts muted, is unmuted after successful play, so browsers do not block it.",
+        "If autoplay is blocked by the browser, the button still functions to start playback on first click.",
+        "The music toggle button correctly shows a 'playing' (pause) icon when music is auto-playing.",
+        "loop=true and preload='auto' remain set on the audio element.",
+        "The button still allows the user to pause and resume the music at any time."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/MusicToggle.tsx",
+          "operation": "modify",
+          "description": "Add useEffect hook that runs on component mount to attempt muted autoplay. Set audio element muted=true initially, call audioRef.current.play(), and if the promise resolves successfully, unmute the audio and update isPlaying state to true. If the play promise is rejected (browser blocks autoplay), catch the error silently and preserve the existing lazy-load-on-first-click behavior. Ensure the toggle button icon reflects the correct playing/paused state after autoplay attempt. Preserve loop=true and preload='auto' attributes on the audio element. Keep the existing handleToggle function unchanged so users can pause/resume at any time."
+        }
+      ]
+    }
+  ]
+}

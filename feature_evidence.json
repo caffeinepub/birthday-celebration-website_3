@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-musictoggle-tsx-to-attempt-auto-playing-the-background-music-as-soon-as-the-website-is-opened-on-component-mount-immediately-try-to-play-the-audio-at-assets-music-background-mp3-without-waiting-for-a-user-click-because-browsers-block-autoplay-of-unmuted-audio-set-the-audio-element-to-muted-initially-attempt-to-play-it-and-if-successful-unmute-it-this-is-the-standard-muted-autoplay-technique-that-bypasses-autoplay-restrictions-if-the-muted-autoplay-attempt-fails-e-g-browser-policy-blocks-it-entirely-fall-back-to-the-existing-lazy-load-on-first-click-behaviour-the-toggle-button-must-still-reflect-the-current-playing-paused-state-correctly-and-the-user-must-still-be-able-to-pause-resume-with-the-button-preserve-loop-true-and-preload-auto",
+      "featureTitle": "Update MusicToggle.tsx to attempt auto-playing the background music as soon as the website is opened. On component mount, immediately try to play the audio at '/assets/music/background.mp3' without waiting for a user click. Because browsers block autoplay of unmuted audio, set the audio element to muted initially, attempt to play it, and if successful unmute it — this is the standard 'muted autoplay' technique that bypasses autoplay restrictions. If the muted autoplay attempt fails (e.g. browser policy blocks it entirely), fall back to the existing lazy-load-on-first-click behaviour. The toggle button must still reflect the current playing/paused state correctly, and the user must still be able to pause/resume with the button. Preserve loop=true and preload='auto'.",
+      "files": [
+        "frontend/src/components/MusicToggle.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

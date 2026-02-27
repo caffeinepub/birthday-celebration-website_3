@@ -1,0 +1,37 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-27T11:47:20.345Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-17",
+        "summary": "Update MusicToggle.tsx to attempt auto-playing the background music as soon as the website is opened. On component mount, immediately try to play the audio at '/assets/music/background.mp3' without waiting for a user click. Because browsers block autoplay of unmuted audio, set the audio element to muted initially, attempt to play it, and if successful unmute it — this is the standard 'muted autoplay' technique that bypasses autoplay restrictions. If the muted autoplay attempt fails (e.g. browser policy blocks it entirely), fall back to the existing lazy-load-on-first-click behaviour. The toggle button must still reflect the current playing/paused state correctly, and the user must still be able to pause/resume with the button. Preserve loop=true and preload='auto'.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/MusicToggle.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/MusicToggle.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/MusicToggle.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "build_request",
+  "title": "Auto-play background music on page load",
+  "projectName": "Pallavi Birthday",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "text": "Update MusicToggle.tsx to attempt auto-playing the background music as soon as the website is opened. On component mount, immediately try to play the audio at '/assets/music/background.mp3' without waiting for a user click. Because browsers block autoplay of unmuted audio, set the audio element to muted initially, attempt to play it, and if successful unmute it — this is the standard 'muted autoplay' technique that bypasses autoplay restrictions. If the muted autoplay attempt fails (e.g. browser policy blocks it entirely), fall back to the existing lazy-load-on-first-click behaviour. The toggle button must still reflect the current playing/paused state correctly, and the user must still be able to pause/resume with the button. Preserve loop=true and preload='auto'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "I want the song to start as soon as the website is opened."
+        ]
+      },
+      "acceptanceCriteria": [
+        "When the page first loads, the audio begins playing automatically without requiring the user to click the music button.",
+        "The muted-autoplay trick is used: audio starts muted, is unmuted after successful play, so browsers do not block it.",
+        "If autoplay is blocked by the browser, the button still functions to start playback on first click.",
+        "The music toggle button correctly shows a 'playing' (pause) icon when music is auto-playing.",
+        "loop=true and preload='auto' remain set on the audio element.",
+        "The button still allows the user to pause and resume the music at any time."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui/.",
+    "Preserve the existing lazy-load-on-first-click fallback in case autoplay is fully blocked.",
+    "Audio file path must remain '/assets/music/background.mp3'."
+  ],
+  "nonGoals": [
+    "Changing the visual design or styling of the MusicToggle button.",
+    "Adding a new audio track or changing the music source.",
+    "Modifying any section other than MusicToggle.tsx."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
